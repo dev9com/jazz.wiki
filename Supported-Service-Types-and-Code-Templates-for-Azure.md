@@ -70,7 +70,7 @@ Example: `2017-04-07T00:01:39 5faf8e67-1b25-11e7-80c2-05b982578e1a INFO RequestH
 
 Services of type `function` have the same build/deployment process and template structure similar to `API` services except for the swagger specification. All other configurations and process explained above will be applicable for this service type as well. 
 
-After successful deployment, Jazz UI will display the endpoint (ARN) of the function (lambda) under each environment.
+After successful deployment, Jazz UI will display the endpoint of the function (functionapp) under each environment.
 
 ## Developing Static Websites (Service type – Website)
 
