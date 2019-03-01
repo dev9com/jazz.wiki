@@ -71,7 +71,7 @@ Services of type `function` have the same build/deployment process and template 
 
 After successful deployment, Jazz UI will display the endpoint of the function (functionapp) under each environment.  Azure function requires to specify an event source during initial creation.
 
-Azure function has a specific file structure and use `function.json` to configure function input and output binding.  `function.json` is applied during the initial creation and it is not part of function template so it is not in the project repo.  So users cannot update function input/output event type, name during the update process which current jazz UI does not support it anyway.
+Azure function has a specific file structure and use `function.json` to configure function input and output binding.  `function.json` is set during the deployment process based on service catalog so it is not part of function template hence not in the project repo.
 
 
 ## Developing Static Websites (Service type – Website)
