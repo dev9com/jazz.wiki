@@ -35,15 +35,14 @@ Template swagger specification that Jazz provides contains few place holders (th
 
 ### Deployment Configurations
 
-The deployment configurations are stored in the `deployment-env.yml` file. This file contains metadata related to the service. Developers can use this configuration file to override few configurations (like memory assigned to the function). 
+The deployment configurations are stored in the `deployment-env.yml` file. This file contains metadata related to the service. 
 
 * `service_id` – Service ID. *Do not override this!*
-* `providerMemorySize` –  Memory size that you can allocate to your API (underlying function).
-* `providerTimeout` –  Timeout after which function errors out.
-* `region` – Region where the API will be deployed.
-* `iamRoleARN` - IAM role that your function should assume. By default, Jazz assigns a role with bare minimum permissions. If your service needs to access other AWS services (like AWS DynamoDB, AWS KMS etc.), you have to create a custom IAM role with the desired permissions and provide the ARN here.
-* `artifact` – (Specific to java) Should be same as the artifact name given in the maven config file - `pom.xml`.
-* `mainClass` – (Specific to java) Should be the name of the main Handler class.
+
+
+We dont configure memory or timeout but we use azure default.
+* `providerMemorySize` –  We use consumption plan so each instance of the Functions host is limited to 1.5 GB of memory by default.
+* `providerTimeout` –  Timeout after which function errors out, we use azure function default 5 minutes.
 
 
 ### Test Driven Development (TDD)
@@ -70,7 +69,10 @@ Example: `2017-04-07T00:01:39 5faf8e67-1b25-11e7-80c2-05b982578e1a INFO RequestH
 
 Services of type `function` have the same build/deployment process and template structure similar to `API` services except for the swagger specification. All other configurations and process explained above will be applicable for this service type as well. 
 
-After successful deployment, Jazz UI will display the endpoint of the function (functionapp) under each environment.
+After successful deployment, Jazz UI will display the endpoint of the function (functionapp) under each environment.  Azure function requires to specify an event source during initial creation.
+
+Azure function has a specific file structure and use `function.json` to configure function input and output binding.  `function.json` is applied during the initial creation and it is not part of function template so it is not in the project repo.  So users cannot update function input/output event type, name during the update process which current jazz UI does not support it anyway.
+
 
 ## Developing Static Websites (Service type – Website)
 
