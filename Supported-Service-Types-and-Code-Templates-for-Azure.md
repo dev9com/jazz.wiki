@@ -61,9 +61,9 @@ Based on the runtime, Jazz uses different tools for code analysis. `JSHint` (*`E
 
 Jazz templates come with logger utilities that does custom  logging so that the platform captures logs correctly and pushes them to log management solutions like ElasticSearch or  Splunk. AWS APIGateway and AWS Lambda functions write these logs to AWS CloudWatch service which are then pushed to Jazz managed ElasticSearch service (or Splunk if enabled). Java templates use Log4j, NodeJs and Python services use custom loggers in the templates. All templates follow common logging format for Jazz to parse and push them to the managed log engine.
 
-Log format: `{TIMESTAMP} {REQUEST_ID} {LOG_LEVEL} {CLASS/FUNCTION:LINE NUMBER} {LOG_MESSAGE}`
+Log format: `{TIMESTAMP} {LOG_LEVEL} {REQUEST_ID}  {LOG_MESSAGE}`
 
-Example: `2017-04-07T00:01:39 5faf8e67-1b25-11e7-80c2-05b982578e1a INFO RequestHandler:31 Hello! you have logged this message`
+Example: `2019-03-05T21:45:29.951 [Information] f7dc181f-f9c4-4341-9f7f-dc0b5e9f41b0 Interesting runtime events (Eg. connection established, data fetched etc.)`
 
 ## Developing a Function (Service type - Function)
 

@@ -12,7 +12,7 @@ You can start creating your serverless service using the Jazz self-service porta
 
 You can create services of the following types using Jazz - 
 * RESTful APIs
-* Functions (Lambda in AWS)
+* Functions (Lambda in AWS, FunctionApp in Azure)
 * Static Websites
 
 ## Request for Service Creation
@@ -34,7 +34,7 @@ To create a new service, you will need to provide details below:
 ## Development Workflow
 
 1. Clone the service repository on your machine.
-1. You will have a preloaded template depending on your service type & runtime that you have selected. 
+1. You will have a preloaded template depending on your platform, service type & runtime that you have selected. 
 1. Once you understand where and what to change, start working on your code to implement your business logic and push the changes to a feature branch. As a best practice, you should always push your changes to a feature branch. Jazz, by default, rejects any direct code push to master branch.
 1. On pushing your changes to a feature branch, a deployment workflow kicks in automatically through Jenkins that builds, deploys and notifies user with  the status (CI/CD)
 1. In Jazz UI, 'Deployments' View under a particular environment will reflect the deployment status. With a simple button click, you can retry a deployment if it fails for any reason.
