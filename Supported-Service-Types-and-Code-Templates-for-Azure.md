@@ -47,7 +47,8 @@ We dont configure memory or timeout but we use azure default.
 
 ### Test Driven Development (TDD)
 
-Templates for both `API` and `Function` service types come with sample unit test cases (available in the `test` folder) to enable TDD. Developers should extend it and add more unit test cases based on their specific business scenarios. NodeJs uses `mocha` with `chai` as the unit testing framework. Java uses `JUnit` and python uses `pytest` in Jazz environments.
+Templates for both `API` and `Function` service types come with sample unit test cases (available in the `test` folder) to enable TDD. Developers should extend it and add more unit test cases based on their specific business scenarios. NodeJs uses `mocha` with `chai` as the unit testing framework. 
+C# template does not have sample test cases in Jazz environments.
 
 All unit test cases will be run during build process and build workflow aborts when there are failed test cases. Build logs (Jenkins) should provide more details on failed test cases.
 
@@ -59,7 +60,7 @@ Based on the runtime, Jazz uses different tools for code analysis. `JSHint` (*`E
 
 ### Application Logging
 
-Jazz templates come with logger utilities that does custom  logging so that the platform captures logs correctly and pushes them to log management solutions like ElasticSearch or  Splunk. AWS APIGateway and AWS Lambda functions write these logs to AWS CloudWatch service which are then pushed to Jazz managed ElasticSearch service (or Splunk if enabled). Java templates use Log4j, NodeJs and Python services use custom loggers in the templates. All templates follow common logging format for Jazz to parse and push them to the managed log engine.
+TBD by Edward logging solution
 
 Log format: `{TIMESTAMP} {LOG_LEVEL} {REQUEST_ID}  {LOG_MESSAGE}`
 
