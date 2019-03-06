@@ -16,7 +16,7 @@ a minute. Once created, service endpoints are available to use almost instantane
 
 2. Focus on your code!
     * Jazz bundles all the best practices into well-defined 'code templates' and pushes into a dedicated git repository.
-    * Supports multiple programming languages: Java, Python, NodeJS, Go.
+    * Supports multiple programming languages: Java, Python, NodeJS, Go, and C# (azure only).
 
 3. Intuitive User Interface to make software development a lot more fun!
     * Create, view and manage your services using Jazz's simple yet powerful user interface.
