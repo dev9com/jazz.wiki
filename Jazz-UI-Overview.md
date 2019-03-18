@@ -40,7 +40,7 @@ For creating a new service:
 
 1) Choose the type of service you want to create: API, Function (Lambda) or Website
 
-2) Choose the platform (we currently support only AWS)
+2) Choose the platform (we currently support only AWS and AZURE)
 
 3) Choose the runtime: nodejs, java or python or c# for Azure
 
