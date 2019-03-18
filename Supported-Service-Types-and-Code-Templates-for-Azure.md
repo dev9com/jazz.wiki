@@ -77,8 +77,8 @@ Azure function has a specific file structure and use `function.json` to configur
 
 ## Developing Static Websites (Service type – Website)
 
-Jazz provides a simple template when developers create Static Websites. Developers need to (git) push the static content into a folder in the template. Jazz takes care of uploading this static content to an S3 bucket, configure CloudFront distribution (if user opts in) and updates other applicable configurations. The static website template contains these two files/folders - 
+Jazz provides a simple template when developers create Static Websites. Developers need to (git) push the static content into a folder in the template. Jazz takes care of uploading this static content to a storage account, create CDN (if user opts in) and updates other applicable configurations. The static website template contains these two files/folders - 
 * `deployment-env.yml` contains `service_id` and few other configuration values that Jazz might need during deployment.
 * `app` folder contains static content - html, css, js, images, fonts etc. This folder should contain index.html file that would be the home page of your website.
 
-After successful deployment, Jazz UI will display the endpoint (Cloudfront) for the service under each environment.
+After successful deployment, Jazz UI will display the endpoint (CDN) for the service under each environment.
