@@ -35,7 +35,7 @@ To create a new service, click on "Create Service" button. User can create a ser
 
 
 ![Jazz UI - Create Service](https://github.com/tmobile/jazz/blob/master/misc/wiki/images/JazzUI_CreateService.JPG)
-![JAzz UI - Create Azure](https://github.com/dev9com/jazz/blob/heina-chang-patch-1/misc/wiki/images/createAzure.png)
+![JAzz UI - Create Azure](https://github.com/dev9com/jazz/blob/azure-master/misc/wiki/images/createAzure.png)
 For creating a new service:
 
 1) Choose the type of service you want to create: API, Function (Lambda) or Website
