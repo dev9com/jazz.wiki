@@ -36,6 +36,7 @@ To create a new service, click on "Create Service" button. User can create a ser
 
 ![Jazz UI - Create Service](https://github.com/tmobile/jazz/blob/master/misc/wiki/images/JazzUI_CreateService.JPG)
 ![JAzz UI - Create Azure](https://github.com/dev9com/jazz/blob/azure-master/misc/wiki/images/createAzure.png)
+
 For creating a new service:
 
 1) Choose the type of service you want to create: API, Function (Lambda) or Website
@@ -57,8 +58,20 @@ Please refer to [create-service](https://github.com/tmobile/jazz/wiki/CI-CD-usin
 From the service catalog page, click on the service which would take you to the service details page as shown below:
 
 ![Jazz UI - View Service Details](https://github.com/tmobile/jazz/blob/master/misc/wiki/images/JazzUI_ViewService.JPG)
+![](https://github.com/dev9com/jazz/blob/story/heina-addImages/misc/wiki/images/jazz-ui-env.jpg)
+Service details page provides the details of the service. You will find a link to the code repository where the template files are available for further development.  This view shows multiple environments.
 
-Service details page provides the details of the service. You will find a link to the code repository where the template files are available for further development.
+## View Assets 
+From the service details page, click on the environment and assets tab which would take you to the assets details page as shown below:
+![assets](https://github.com/dev9com/jazz/blob/story/heina-addImages/misc/wiki/images/jazz-ui-assets.png)
+
+Assets page provides a list of assets created in this service.  This info helps creating client to trigger function or connecting this service.
+
+## Test Function
+From the service details page, click on the environment and the overview page which shows you the endpoint and TEST FUNCTION/TEST API/TEST WEBSITE button as shown below:
+_![testFunction](https://github.com/dev9com/jazz/blob/story/heina-addImages/misc/wiki/images/jazz-ui-testFunction.jpg)_
+
+Test button gives you a quick test if function/api/website is successfully deployed.
 
 ## Delete Service 
 
