@@ -25,8 +25,8 @@ After successful login, user is taken to the dashboard (services catalog) as sho
 * Shows the list of services that were created by the user
 * User can view the details of the service by clicking on a service
 * User can create new services by clicking on the "Create Service" button
-
-![Jazz UI - Service Catalog](https://github.com/tmobile/jazz/blob/master/misc/wiki/images/JazzUI_ServicesCatalog.JPG)
+* User can filter services by type (api, function, website), as well as by platform (aws, azure)
+![Jazz UI - Service Catalog](https://github.com/dev9com/jazz/blob/azure-master/misc/wiki/images/JazzUI_Overview.png)
 
 
 ## Create Service
