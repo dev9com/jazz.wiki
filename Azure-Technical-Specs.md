@@ -33,7 +33,10 @@ The CDN account will then be bound to the storage accounts static website direct
 ### Api Deployment
 During the API service deployment, the azure module will create the following components: 
 * Storage Account
+  The storage account will be used to house the function. This is needed to deploy a function app in azure.
 * App Hosting Plan
+  The App hosting plan is also required to deploy a function and it enabled the execution of the function. 
 * Function App
+  This is the actual app being created. To accomplish this jazz uploads the function template to the www/root directory of the function app account. For the purposes of api deployment, jazz will also set the CORs policy for the function to "*"
 * Api Gateway
 ### Function Deployment
