@@ -23,7 +23,7 @@ Read more about swagger specification [here](https://swagger.io/getting-started/
 
 Template swagger specification that Jazz provides contains few place holders (that you can ignore during your spec development) but the final version gets auto generated and gets updated based on the deployment environment during the build & deploy process. You will see following placeholder values which  are usually replaced during the build process.
 
-* `{domain}` - Title field in swagger that will be replaced with service name by default from the deployment configurations file. You are free to override it.
+* `{domain}` - Title field in swagger that will be replaced with service name. Do not override it.
 
 * `{functionName}` - The host field which is the endpoint where the API will be published. Each environment has different endpoint provided. This will be auto populated during the build/deployment phase.
 
