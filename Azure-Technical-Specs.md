@@ -21,7 +21,10 @@ Azure service deployment process closely mirrors the AWS deployment process, wit
 Just like AWS deployment, Azure deployment is triggered from the UI when the user selects azure as the type of platform they want to deploy. The service parameters are then sent to the Jenkins container to kick off the service deployment process. Unlike for AWS, Jenkinks does not use the serverless framework to deploy azure services, instead it uses a custom module that interacts with the azure api. This module is responsible for creating, deleting, and updating all azure components. This module is a cli tool installed into the Jenkins container just like the serverless framework. 
 
 ### Website Deployment
-
+During website service deployment, the azure module will create a few services in your azure account: 
+* Storage Account
+* CDN Endpoint
+* CDN Account
 ### Api Deployment
 
 ### Function Deployment
