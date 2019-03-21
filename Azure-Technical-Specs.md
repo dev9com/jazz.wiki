@@ -15,3 +15,4 @@ Each resource group will then have an Api Management Service installed. This ins
 The Api Management Service is a component needed to deploy and use Api Gateways. It will be shared across all api gateways in the respective resource group. Do not delete it or rename it.
 
 ## Azure Service Deployment
+Azure service deployment process closely mirrors the AWS deployment process, with a few key differences. The deployment flow is described below. 
