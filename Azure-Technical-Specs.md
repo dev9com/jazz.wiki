@@ -8,3 +8,4 @@
     * Api Deployment
     * Function Deployment
 
+##Azure installer
