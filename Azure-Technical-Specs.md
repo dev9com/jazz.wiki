@@ -9,6 +9,7 @@
     * Function Deployment
 
 ## Azure installer
+# Overview
 During the azure extension installation, the installer will initialize a number of components in the the azure environment you provided.
 The installer will create 3 different resource groups. One for each environment(Development, Staging, and Production) respectively.
 Each resource group will then have an Api Management Service installed. This installation process can take up to 35 minutes. 
