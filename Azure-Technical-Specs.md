@@ -1,4 +1,4 @@
-# Azure
+# Overview
 
 * [Azure installer](https://github.com/tmobile/jazz/wiki/Supported-Service-Types-and-Code-Templates#developing-an-api-service-type---api)
     * Azure installed components
