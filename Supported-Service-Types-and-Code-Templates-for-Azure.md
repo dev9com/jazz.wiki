@@ -15,7 +15,7 @@
 
 Developing an API starts with defining an API specification using swagger. The default template provides a working sample of a swagger specification to start with, defining few basic model definitions, mappings required for handling success and failure scenarios, request/response mappings, CORS header definitions for allowing cross-site origin calls etc. Swagger specification can be developed in JSON/YAML; Jazz template comes with a JSON version. A sample version of the specification is available in `swagger` folder.
 
-[Click](https://github.com/tmobile/jazz/blob/master/misc/wiki/swagger/swagger.json) here for a sample version of swagger specification that comes with the template.
+[Click](https://github.com/dev9com/jazz/blob/master/misc/wiki/swagger/azure-swagger.json) here for a sample version of swagger specification that comes with the template.
 
 Developers can modify their swagger files using swagger [editor](http://editor.swagger.io/). You can load the swagger specification file by copy pasting the file content or import from a url into this editor.
 
@@ -23,15 +23,9 @@ Read more about swagger specification [here](https://swagger.io/getting-started/
 
 Template swagger specification that Jazz provides contains few place holders (that you can ignore during your spec development) but the final version gets auto generated and gets updated based on the deployment environment during the build & deploy process. You will see following placeholder values which  are usually replaced during the build process.
 
-* `{api_deployment_node_title}` - Title field in swagger that will be replaced with service name by default from the deployment configurations file. You are free to override it.
+* `{domain}` - Title field in swagger that will be replaced with service name by default from the deployment configurations file. You are free to override it.
 
-* `{api_host_name}` - The host field which is the endpoint where the API will be published. Each environment has different endpoint provided. This will be auto populated during the build/deployment phase.
-
-* `{domain}` – This will be replaced with domain name from the deployment configuration file. Do not modify it.
-
-* `{service_name}` – This will be replaced with service name from the deployment configuration file. Do not modify it.
-
-* `{lambda_function_name}` – The uri field which has the name of the lambda function being deployed. This will be auto populated during the deployment workflow.
+* `{functionName}` - The host field which is the endpoint where the API will be published. Each environment has different endpoint provided. This will be auto populated during the build/deployment phase.
 
 ### Deployment Configurations
 
