@@ -15,5 +15,7 @@ Each resource group will then have an Api Management Service installed. This ins
 The Api Management Service is a component needed to deploy and use Api Gateways. It will be shared across all api gateways in the respective resource group. Do not delete it or rename it.
 
 ## Azure Service Deployment
-Azure service deployment process closely mirrors the AWS deployment process, with a few key differences. The deployment flow is described below. 
+Azure service deployment process closely mirrors the AWS deployment process, with a few key differences. The deployment flow is described below.
+***
+ 
 Just like AWS deployment, Azure deployment is triggered from the UI when the user selects azure as the type of platform they want to deploy. The service parameters are then sent to the Jenkins container to kick off the service deployment process. Unlike for AWS, Jenkinks does not use the serverless framework to deploy azure services, instead it uses a custom module that interacts with the azure api. 
