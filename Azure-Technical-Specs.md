@@ -26,5 +26,9 @@ During website service deployment, the azure module will create a few services i
 * CDN Endpoint
 * CDN Account
 ### Api Deployment
-
+During the API service deployment, the azure module will create the following components: 
+* Storage Account
+* App Hosting Plan
+* Function App
+* Api Gateway
 ### Function Deployment
