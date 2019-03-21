@@ -43,4 +43,6 @@ During the API service deployment, the azure module will create the following co
   This is the actual app being created. To accomplish this jazz uploads the function template to the www/root directory of the function app account. For the purposes of api deployment, jazz will also set the CORs policy for the function to "*"
 
 * Api Gateway
+
+  The api gateway is the outward facing component of this deployment type. It is created from the swagger.json file described in later section of this documentation. In order to be able to test the api gateway from swagger.io a product has to be attached to the gateway. A product is a general descriptor of rules and settings that apply to any number of api gateways. Jazz will do that, and also set the CORs policy for the gateway to "allow all". 
 ### Function Deployment
