@@ -23,9 +23,11 @@ Just like AWS deployment, Azure deployment is triggered from the UI when the use
 ### Website Deployment
 During website service deployment, the azure module will create a few services in your azure account: 
 * Storage Account
+
    The storage account will store the static files that make up the website. In order to accomplish this, the deployment module will first create the storage account, and then enable static website hosting for the account. 
 It will then upload the website folder to the ./$web directory of the storage account. 
 * CDN Account
+
    The CDN Account is used when the user chooses to have a CDN when starting deployment.(Currently not optional)
 The CDN account will then be bound to the storage accounts static website directory and an endpoint will be generated. 
 * CDN Endpoint
