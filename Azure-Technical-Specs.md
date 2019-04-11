@@ -1,4 +1,4 @@
-# Overview
+ÂÂ# Overview
 
 * [Azure installer](https://github.com/dev9com/jazz/wiki/Azure-Technical-Specs#azure-installer)
     * Installed components
@@ -9,10 +9,27 @@
     * Function Deployment
 
 ## Azure installer
-During the azure extension installation, the installer will initialize a number of components in the the azure environment you provided.
-The installer will create 3 different resource groups. One for each environment(Development, Staging, and Production) respectively.
-Each resource group will then have an Api Management Service installed. This installation process can take up to 35 minutes. 
-The Api Management Service is a component needed to deploy and use Api Gateways. It will be shared across all api gateways in the respective resource group. Do not delete it or rename it.
+Azure is installed through a Jazz extension. The installer is Python based and relies on the `click` and `requests` python libraries. The installer takes the current Jazz configuration and adds the ability to run Azure deployed functions. 
+
+During the azure extension installation, the installer uses `Terraform` to create a number of components inside of Azure: ResourceGroups, API Management servers, and EventHub. The diagram below show this.
+
+![Azure Installer](./azure-installer.png)
+
+### Installed components
+
+#### ResourceGroup
+
+One Azure ResourceGroup is installed for the three core environment types in Jazz: development, staging, and production. These ResourceGroups house the API Manager servers and the EventHub for monitoring integration. The ResourceGroups live for the lifetime of the Azure extension installation.
+
+#### API Management (APIM)
+
+Azure requires an API Management server for all APIs. Because there are three environment types in Jazz with separate isotation levels, an APIM is required  for each environment: development, staging, and production. 
+
+The APIM has different cost tiering for running. These tiers directly tie to platform usage and should be selected at extension installation time to match the needs of Jazz. For example, the development APIM might leverage the CONSUMPTION or DEVELOPER tier to keep costs of running an APIM low, while the production APIM might run BASIC, STANDARD, or PREMIUM based on the traffic needs of the Jazz APIs that will be deployed to Azure: see the [APIM pricing page for details](https://azure.microsoft.com/en-us/pricing/details/api-management/).
+
+### EventHub
+
+The Azure EventHub is used to transfer monitoring events to AWS for deployed Jazz functions. 
 
 ## Azure Service Deployment
 Azure service deployment process closely mirrors the AWS deployment process, with a few key differences. The deployment flow is described below.
